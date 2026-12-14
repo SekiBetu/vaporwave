@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <title>蒸 気 機 - 蒸汽波 - 蒸汽波图片生成器 - 虚拟信号风格化影像后期工具</title>
-<link rel="stylesheet" href="document.css?r=20220403">
+<link rel="stylesheet" href="document.css?r=full-height">
 <meta name="viewport" content="width=device-width,user-scalable=0">
 </head>
 <body>
@@ -49,14 +49,6 @@
 				</div>
 
 			</div>
-		</div>
-		<div class="img-list" @scroll="imagesScroll">
-			<img v-for="image,index in images"
-				:key="index"
-			     crossOrigin="Anonymous"
-			     :src="image.show ? imageBaseURi + image.src : null"
-			     @click="setImageAndDraw"
-			     @load="index===0 && setImageAndDraw($event)">
 		</div>
 		<div class="side-right-box">
 			<div class="btn-box">
@@ -106,7 +98,6 @@
 						</p>
 						<p>
 							← 最左面是公共预设列表，现在是我的一些预设<br>
-							↙ 网面下缘是样图列表，可以配合预设预览风格<br>
 							↓ 往下滚动是选项设置列表，最下可保存和分享
 						</p>
 					</div>
